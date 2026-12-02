@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ChitChatBot: Live Chat Translator for Kick, Twitch &amp; YouTube</title>
-<meta name="description" content="A live chat translator for Kick and Twitch. A bot that translates your chat right in your channel, plus a free viewer extension for Kick, Twitch, YouTube, TikTok and Rumble.">
+<meta name="description" content="A free Chrome extension that translates live chat on Kick, Twitch, YouTube, TikTok LIVE and Rumble, right under every message, and lets you write back in their language.">
 <link rel="canonical" href="https://chitchatbot.stream/">
 <link rel="icon" type="image/png" href="favicon.png">
 <meta property="og:title" content="ChitChatBot: Live Chat Translator for Kick, Twitch &amp; YouTube">
@@ -13,9 +13,9 @@
 <meta property="og:url" content="https://chitchatbot.stream/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ChitChatBot: Live Chat Translator for Kick, Twitch &amp; YouTube">
-<meta name="twitter:description" content="A live chat translator for Kick and Twitch. A bot for streamers, plus a free viewer extension for live chat everywhere.">
+<meta name="twitter:description" content="A free Chrome extension that translates live chat on Kick, Twitch, YouTube, TikTok LIVE and Rumble, right under every message, and lets you write back in their language.">
 <meta name="twitter:image" content="https://chitchatbot.stream/og.png">
-<meta property="og:description" content="A live chat translator for Kick and Twitch. A bot for streamers, plus a free viewer extension for live chat everywhere.">
+<meta property="og:description" content="A free Chrome extension that translates live chat on Kick, Twitch, YouTube, TikTok LIVE and Rumble, right under every message, and lets you write back in their language.">
 <meta property="og:image" content="https://chitchatbot.stream/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,47 +23,21 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ChitChatBot","url":"https://chitchatbot.stream/"}</script>
 <link rel="stylesheet" href="style.css?v=20261028b">
 <style>
-.kickbtn{background:#53fc18;border-color:#53fc18;color:#0a1a03;font-weight:800}
-.twbtn{background:#9146ff;border-color:#9146ff;color:#fff;font-weight:800}
 .btn{border-radius:6px;padding:7px 14px;font-size:14px}
-.chat,.st,.pv,.inp{border-radius:8px}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:44px 0 8px;border-top:1px solid var(--line)}
-.st{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:16px 18px}
-.st b.n{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:rgba(255,166,207,.14);border:1px solid rgba(255,166,207,.5);color:var(--accent);font:800 13px system-ui;margin-bottom:10px}
-.st h3{font-size:17px;margin:0 0 4px}
-.st p{margin:0;color:var(--muted);font-size:15px}
-.stt{padding:44px 0 0;border-top:1px solid var(--line)}
-.stt h2{margin-bottom:6px}
-.stt>p{color:var(--muted);margin:0 0 18px;max-width:56ch}
-@media (max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
-.cmdrow{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 0}
-
+.chat,.pv,.inp{border-radius:8px}
 .cap{margin:10px 2px 0;font-size:13px;color:var(--muted);font-style:italic}
 .pill.extp{background:rgba(255,166,207,.14);color:#ffa6cf;border-color:rgba(255,166,207,.55)}
 .hero2{text-align:center;padding:30px 0 0;max-width:820px;margin:0 auto}
 .hero2 .herologo{max-width:240px;display:block;margin:0 auto}
 .hero2 h1{font-size:32px;margin:12px 0 6px}
-.hero2 .lede{margin:0 auto 22px;max-width:52ch;font-size:16px}
-.two4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;text-align:left}
-.two4 .col{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;display:flex;flex-direction:column;align-items:flex-start;transition:border-color .15s}
-.two4 .col:hover{border-color:rgba(255,255,255,.3)}
-.two4 h3{margin:0 0 4px;font-size:20px}
-.two4 p{margin:0 0 14px;color:var(--muted);font-size:15px;line-height:1.5;flex:1}
-.extbtn{background:transparent;border:1px solid #ffa6cf;color:#ffa6cf;font-weight:800}
-.extbtn:hover{background:rgba(255,166,207,.12)}
+.hero2 .lede{margin:0 auto 18px;max-width:56ch;font-size:16px}
+.cta.center{justify-content:center}
 .prod{margin-top:36px;border-radius:16px;padding:6px 26px 30px}
+.extw .row:first-child{border-top:0}
 .extw{border:1px solid rgba(255,166,207,.45);background:linear-gradient(rgba(255,166,207,.06),transparent 240px)}
-.phead{padding:16px 0 0}
-.phead h2{font-size:24px;margin:6px 0 0}
-.phead p{margin:0;font-size:14px;color:var(--muted)}
-.prod .top{padding-top:18px}
-.prod .steps,.prod .stt{padding-top:26px;border-top-color:rgba(255,255,255,.1)}
-.row.ext .chat{border-color:rgba(255,166,207,.5)}
-.botsec .chat{border-color:rgba(83,252,24,.5)}
-.botsec .soonchat .chat{border-color:transparent}
 header.site nav a[href*="ko-fi"]{color:#ffa6cf;font-weight:700}
 header.site nav a[href*="ko-fi"]:hover{color:#ffc4de}
-@media (max-width:760px){.two4{grid-template-columns:minmax(0,1fr)}.hero2 .herologo{max-width:200px}.prod{padding:4px 16px 24px}}
+@media (max-width:760px){.hero2 .herologo{max-width:200px}.prod{padding:4px 16px 24px}}
 </style>
 
 </head>
@@ -71,56 +45,21 @@ header.site nav a[href*="ko-fi"]:hover{color:#ffc4de}
 <div class="bgl" aria-hidden="true"><svg class="bb" viewBox="0 0 24 24" style="left:-4%;top:10%;width:300px;transform:rotate(-8deg)" aria-hidden="true"><path d="M4 4h16a3 3 0 013 3v8a3 3 0 01-3 3h-7l-5 4v-4H4a3 3 0 01-3-3V7a3 3 0 013-3z" fill="none" stroke="#fff" stroke-width=".35"/></svg><svg class="bb" viewBox="0 0 24 24" style="left:70%;top:30%;width:360px;transform:rotate(10deg)" aria-hidden="true"><path d="M4 4h16a3 3 0 013 3v8a3 3 0 01-3 3h-7l-5 4v-4H4a3 3 0 01-3-3V7a3 3 0 013-3z" fill="none" stroke="#fff" stroke-width=".35"/></svg><svg class="bb" viewBox="0 0 24 24" style="left:5%;top:60%;width:280px;transform:rotate(6deg)" aria-hidden="true"><path d="M4 4h16a3 3 0 013 3v8a3 3 0 01-3 3h-7l-5 4v-4H4a3 3 0 01-3-3V7a3 3 0 013-3z" fill="none" stroke="#fff" stroke-width=".35"/></svg><svg class="bb" viewBox="0 0 24 24" style="left:75%;top:80%;width:320px;transform:rotate(-6deg)" aria-hidden="true"><path d="M4 4h16a3 3 0 013 3v8a3 3 0 01-3 3h-7l-5 4v-4H4a3 3 0 01-3-3V7a3 3 0 013-3z" fill="none" stroke="#fff" stroke-width=".35"/></svg></div>
 <header class="site"><div class="wrap">
   <a class="brand" href="index.html"><img src="icon.png" alt="">ChitChatBot</a>
-  <nav aria-label="Site"><a href="#streamers">For streamers</a><a href="#viewer">For viewers</a><a href="updates.html">Updates</a><a href="faq.html">FAQ</a><a href="https://ko-fi.com/chitchatbot" target="_blank" rel="noopener">♥ Support</a><a class="btn primary" href="/dashboard">Dashboard</a></nav>
+  <nav aria-label="Site"><a href="updates.html">Updates</a><a href="faq.html">FAQ</a><a href="https://ko-fi.com/chitchatbot" target="_blank" rel="noopener">♥ Support</a><a class="btn primary" href="get-extension.html" target="_blank" rel="noopener">Add to Chrome</a></nav>
 </div></header>
 
 <main class="wrap">
   <section class="hero2">
     <img class="herologo" src="logo.png" alt="ChitChatBot live chat translator logo">
     <h1>Is chat roasting you? Now you'll know.</h1>
-    <p class="lede">ChitChatBot is a live chat translator for Kick and Twitch streams. It does two things, and they're not the same thing. Which one are you here for?</p>
-    <div class="two4">
-      <div class="col">
-        <h3>Streaming?</h3>
-        <p>Get the chat translator bot. It sits in your Kick or Twitch channel and translates chat for everybody. Nobody else has to install anything.</p>
-        <a class="btn setup" href="#streamers">Set up the bot</a>
-      </div>
-      <div class="col">
-        <h3>Just watching?</h3>
-        <p>Get the free chat translator extension. It translates chat for you and only you, on Kick, Twitch, YouTube, TikTok and Rumble.</p>
-        <a class="btn extbtn" href="get-extension.html" target="_blank" rel="noopener">Get the extension</a>
-      </div>
-    </div>
+    <p class="lede">A free Chrome extension that translates live chat on Kick, Twitch, YouTube, TikTok LIVE and Rumble. A translation shows up under every message, only on your screen, so chat never knows you needed help.</p>
+    <div class="cta center"><a class="btn primary" href="get-extension.html" target="_blank" rel="noopener">Add to Chrome</a><span class="small">Free. Chrome and Brave, desktop.</span></div>
   </section>
-  <div class="prod botw">
-  <div class="phead bot"><span class="pill botp">THE BOT</span><h2>The bot for streamers</h2><p>Lives in your channel. Everyone in chat sees what it says.</p></div>
-  <section class="top botsec" id="streamers">
-    <div class="topcopy">
-      <h2>Translate Kick and Twitch chat. With a bot that has manners.</h2>
-      <p class="lede">This stream chat translator sits in your Kick or Twitch channel and puts a translation under anything that isn't in your language. Everyone sees it, nobody installs anything, and you can finally stop nodding along.</p>
-      <div class="cta"><a class="btn kickbtn" href="/api/kick/login">Sign in with Kick</a><a class="btn twbtn" href="/api/twitch/login">Sign in with Twitch</a><span class="small">Free. 50,000 characters a month.</span></div>
-    </div>
-    <div class="topchat site-kick soonchat">
-      <div class="chat" role="img" aria-label="Chat where the ChitChatBot bot replies with translations">
-        <div class="msg"><span class="bdgs show"><img src="badges/verified.svg" alt="Verified" title="Verified"></span><span class="u" style="color:#b48cff">lucas_fr:</span> mdr il a <span class="nw">raté <img class="emo" src="emotes/KEKW.webp" alt="KEKW" title="KEKW"></span></div><div class="msg"><span class="u" style="color:#ffa6cf"><span class="bdk show" title="Bot"><svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true"><rect width="18" height="18" rx="3" fill="#53fc18"/><path d="M9 3.4v1.6" stroke="#0a1a03" stroke-width="1.4" stroke-linecap="round"/><circle cx="9" cy="3.2" r="1" fill="#0a1a03"/><rect x="3.8" y="5.2" width="10.4" height="8" rx="2.2" fill="#0a1a03"/><circle cx="6.9" cy="9" r="1.3" fill="#53fc18"/><circle cx="11.1" cy="9" r="1.3" fill="#53fc18"/><path d="M7 11.6h4" stroke="#53fc18" stroke-width="1" stroke-linecap="round"/></svg></span>ChitChatBot:</span> 🇫🇷 lucas_fr: lmao he <span class="nw">missed <img class="emo" src="emotes/KEKW.webp" alt="KEKW" title="KEKW"></span></div><div class="msg"><span class="bdt show" title="Verified"><svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true"><rect width="18" height="18" rx="9" fill="#9146ff"/><path d="M5 9.3l2.7 2.7L13 6.6" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="u" style="color:#ffb454">min_jae:</span> 오늘 방송 진짜 재밌어요 </div><div class="msg"><span class="u" style="color:#ffa6cf"><span class="bdt show" title="Bot"><svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true"><rect width="18" height="18" rx="3" fill="#9146ff"/><path d="M9 3.4v1.6" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/><circle cx="9" cy="3.2" r="1" fill="#fff"/><rect x="3.8" y="5.2" width="10.4" height="8" rx="2.2" fill="#fff"/><circle cx="6.9" cy="9" r="1.3" fill="#9146ff"/><circle cx="11.1" cy="9" r="1.3" fill="#9146ff"/><path d="M7 11.6h4" stroke="#9146ff" stroke-width="1" stroke-linecap="round"/></svg></span>ChitChatBot:</span> 🇰🇷 min_jae: Today's stream is really fun</div>
-      </div>
-      <p class="cap">The bot's lines. Everyone in chat sees them, no install needed.</p>
-    </div>
-  </section>
-  <p class="oneline"><b>Sign in</b><i>&rarr;</i><b>pick your language</b><i>&rarr;</i><b>flip the switch</b>. Done, chat can't hide.<em>Or just type <code>!translate on</code> in your chat.</em></p>
-  <section class="stt">
-    <h2>It behaves itself.</h2>
-    <p>Messages under 3 words are skipped, so "lol" stays "lol". Each person gets a pause between translations, and the bot caps itself per minute, so it never floods your chat.</p>
-  </section>
-</div>
   <div class="prod extw">
-  <div class="phead ext"><span class="pill extp">THE EXTENSION</span><h2>The extension for viewers</h2><p>Lives in your browser. Only you see what it says.</p></div>
   <section class="row ext" id="viewer">
     <div class="rowcopy">
-      
-      <h2>ChitChatBot Viewer, the free Chrome extension</h2>
-      <p>Watching a stream whose chat speaks something else? This free Chrome extension translates Kick chat, Twitch chat, YouTube live chat, TikTok LIVE and Rumble chat, with a translation under every message, and lets you write back in their language. Your emotes survive the trip.</p>
-      <div class="cta"><a class="btn primary" href="get-extension.html" target="_blank" rel="noopener">Add to Chrome</a><span class="small">Chrome and Brave, desktop.</span></div>
+      <h2>Every message, in your language.</h2>
+      <p>Spanish, Japanese, Portuguese, whatever chat throws at you. Every message gets a translation tucked right underneath, replies included. Your emotes survive the trip, 7TV, BetterTTV and FrankerFaceZ too.</p>
     </div>
     <div class="topchat site-kick" data-wrap>
       <div class="pt" role="group" aria-label="Platform"><button type="button" data-p="kick" aria-pressed="true">Kick</button><button type="button" data-p="twitch" aria-pressed="false">Twitch</button><button type="button" data-p="youtube" aria-pressed="false">YouTube</button><button type="button" data-p="rumble" aria-pressed="false">Rumble</button></div>
@@ -131,11 +70,10 @@ header.site nav a[href*="ko-fi"]:hover{color:#ffc4de}
         <div class="msg"><span class="t">12:16</span><span class="bdgs"><img src="badges/founder.png" alt="Founder" title="Founder"></span><span class="bdt" title="Subscriber"><svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true"><rect width="18" height="18" rx="3" fill="#9146ff"/><path d="M9 3.2l1.7 3.6 3.9.5-2.9 2.7.8 3.9L9 11.9 5.5 13.9l.8-3.9-2.9-2.7 3.9-.5z" fill="#fff"/></svg></span><span class="bdy" title="Member"><svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true"><circle cx="9" cy="9" r="8" fill="#2ba640"/><path d="M9 4.4l1.4 3 3.2.4-2.4 2.2.7 3.2L9 11.6l-2.9 1.6.7-3.2L4.4 7.8l3.2-.4z" fill="#fff"/></svg></span><span class="u" style="color:#3ddc97">Anaa_PT:</span> essa jogada foi absurda<div class="tr">that play was crazy</div></div>
         <div class="msg rmsg"><div class="rq"><span class="rqh">Replying to Rob3rtoJ</span> que buena jugada de Messi<div class="rqt">what a great play by Messi</div></div><span class="t">12:18</span><span class="bdgs"><img src="badges/vip.svg" alt="Vip" title="Vip"></span><span class="bdt" title="Subscriber"><svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true"><rect width="18" height="18" rx="3" fill="#9146ff"/><path d="M9 3.2l1.7 3.6 3.9.5-2.9 2.7.8 3.9L9 11.9 5.5 13.9l.8-3.9-2.9-2.7 3.9-.5z" fill="#fff"/></svg></span><span class="bdy" title="Member"><svg viewBox="0 0 18 18" width="18" height="18" aria-hidden="true"><circle cx="9" cy="9" r="8" fill="#2ba640"/><path d="M9 4.4l1.4 3 3.2.4-2.4 2.2.7 3.2L9 11.6l-2.9 1.6.7-3.2L4.4 7.8l3.2-.4z" fill="#fff"/></svg></span><span class="u" style="color:#ff9f5a">sofi_ar:</span> tienes razón, fue increíble<div class="tr">you're right, it was incredible</div></div>
       </div>
-      <p class="cap">The extension's translations. Only you see them, so chat never knows.</p>
+      <p class="cap">Only you see the translations. Chat stays none the wiser.</p>
     </div></section>
   <section class="row flip ext">
     <div class="rowcopy">
-      
       <h2>Talk back. In their language.</h2>
       <p>Write in any language and chat will understand. Type like normal and a small preview shows what's about to go out. Enter sends the translation. Shift+Enter sends what you actually wrote, if you want chat to suffer. You can swap them in the menu.</p>
     </div>
