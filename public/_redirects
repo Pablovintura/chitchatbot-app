@@ -1,0 +1,8 @@
+# Old bot pages and links go home.
+/dashboard     /  302
+/dashboard/*   /  302
+/admin         /  302
+/admin/*       /  302
+/api/kick/*    /  302
+/api/twitch/*  /  302
+/api/admin/*   /  302
